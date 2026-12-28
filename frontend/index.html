@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#09121f">
+    <title>Semiconductor R&D | DevSecOps</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="/" aria-label="Platform home">
+          <span class="brand-mark">S<span>.</span></span>
+          <span class="brand-copy"><strong>SiliconOps</strong><small>ENGINEERING PLATFORM</small></span>
+        </a>
+        <div class="workspace-label">WORKSPACE</div>
+        <div class="workspace-switch"><span class="workspace-icon">◈</span> R&amp;D Platform <span class="chevron">⌄</span></div>
+        <nav aria-label="Main navigation">
+          <a class="nav-link active" href="#overview"><span>◫</span> Overview</a>
+          <a class="nav-link" href="#pipeline"><span>⤳</span> Delivery pipeline</a>
+          <a class="nav-link" href="#integrations"><span>⌘</span> Integrations</a>
+          <a class="nav-link" href="#observability"><span>◉</span> Observability</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="sidebar-status"><span class="pulse"></span><span id="connection-label">Connecting to API</span></div>
+          <div class="user-card"><div class="avatar">RD</div><div><strong>R&amp;D Engineer</strong><small>Platform workspace</small></div><span class="more">···</span></div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="breadcrumbs">Workspaces <span>/</span> Semiconductor R&amp;D</div>
+          <div class="topbar-actions"><span class="environment"><i></i> LOCAL ENVIRONMENT</span><button class="icon-button" aria-label="Notifications">♧</button><div class="avatar small">RD</div></div>
+        </header>
+
+        <section class="content" id="overview">
+          <div class="heading-row">
+            <div><div class="eyebrow"><span class="eyebrow-line"></span> PLATFORM OVERVIEW</div><h1>Ship with confidence.</h1><p class="subtitle">Your semiconductor R&amp;D delivery and security toolchain, at a glance.</p></div>
+            <a class="button button-secondary" href="#integrations"><span>＋</span> Configure integrations</a>
+          </div>
+
+          <div class="notice" role="note"><span class="notice-icon">i</span><p id="notice">Loading platform status…</p></div>
+
+          <div class="section-heading"><div><h2>Platform health</h2><p>Integration readiness for this environment</p></div><span class="live-label"><i></i> API CONNECTED</span></div>
+          <div class="health-grid">
+            <article class="health-card primary-card"><div class="card-top"><span class="card-icon cloud-icon">☁</span><span class="pill healthy"><i></i> HEALTHY</span></div><div class="metric-value">01<span class="metric-unit"> service</span></div><div class="metric-label">FastAPI application</div><div class="card-foot"><span>Toolchain templates</span><strong id="integration-count-card">--</strong></div></article>
+            <article class="health-card"><div class="card-top"><span class="card-icon pipeline-icon">↗</span><span class="pill neutral">READY TO CONFIGURE</span></div><div class="metric-value">05</div><div class="metric-label">Pipeline stages</div><div class="card-foot"><span>CI templates</span><strong>GitHub Actions · Jenkins</strong></div></article>
+            <article class="health-card"><div class="card-top"><span class="card-icon shield-icon">◇</span><span class="pill attention"><i></i> NOT CONNECTED</span></div><div class="metric-value">02</div><div class="metric-label">Security scanners</div><div class="card-foot"><span>Scan results</span><strong>Not available locally</strong></div></article>
+          </div>
+
+          <div class="lower-grid">
+            <section class="panel pipeline-panel" id="pipeline">
+              <div class="panel-heading"><div><h2>Delivery pipeline</h2><p>Reference flow defined in your CI configuration</p></div><span class="panel-symbol">⤳</span></div>
+              <div class="pipeline-track" id="pipeline-stages"><div class="loading">Loading pipeline…</div></div>
+              <div class="panel-footer"><span class="footer-dot"></span> Pipeline executes in GitHub Actions or Jenkins</div>
+            </section>
+
+            <section class="panel" id="observability">
+              <div class="panel-heading"><div><h2>Observability</h2><p>Local application telemetry</p></div><span class="panel-symbol chart-symbol">▥</span></div>
+              <div class="observability-body"><div class="chart-summary"><span>EXPORTED METRICS</span><strong>Request count &amp; latency</strong></div><div class="chart-empty">Start the optional Prometheus/Grafana profile to visualize application metrics.</div><div class="chart-labels"><span>Prometheus scrape endpoint</span><a href="/metrics" target="_blank" rel="noreferrer">View /metrics ↗</a></div></div>
+              <div class="panel-footer">Connect Prometheus and Grafana with Docker Compose</div>
+            </section>
+          </div>
+
+          <section class="panel integrations-panel" id="integrations">
+            <div class="panel-heading"><div><h2>Toolchain integrations</h2><p>Deployment targets and security tools for this project</p></div><span class="integration-count" id="integration-count">— components</span></div>
+            <div class="integration-table-wrap"><table><thead><tr><th>INTEGRATION</th><th>CAPABILITY</th><th>STATUS</th></tr></thead><tbody id="integration-rows"><tr><td colspan="3" class="loading">Loading integrations…</td></tr></tbody></table></div>
+          </section>
+          <footer class="page-footer"><span>SiliconOps <span class="footer-divider">/</span> Python platform starter</span><span>FastAPI <span class="footer-divider">·</span> Infrastructure as code <span class="footer-divider">·</span> Secure delivery</span></footer>
+        </section>
+      </main>
+    </div>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
